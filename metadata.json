@@ -1,0 +1,8 @@
+{
+  "name": "سهم الخير | Sahm Elkher",
+  "description": "مبادرة سهم الخير للمساعدات الشتوية والتبرعات الخيرية في مصر — للمساعدات الخيرية وبناء الأمل ومنح الحياة الكريمة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
